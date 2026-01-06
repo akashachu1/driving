@@ -1,0 +1,30 @@
+import os
+
+# Telegram Configuration
+TELEGRAM_BOT_TOKEN = "8214293826:AAGtMKAQfAyk0HWW-D9jrXC9sXtCOSoQv8I"
+TELEGRAM_CHAT_ID = "1049560108"
+
+# Hardware Configuration
+ESP32_BAUDRATE = 115200
+GPS_BAUDRATE = 9600
+DEFAULT_GPS_PORT = "COM4"
+
+# Detection Thresholds
+EYE_CLOSED_THRESHOLD = 0.20
+EYE_OPEN_THRESHOLD = 0.25
+BLINK_THRESHOLD = 0.18
+ALCOHOL_THRESHOLD = 500
+CONSECUTIVE_FRAMES_THRESHOLD = 90  # ~3 seconds at 30fps
+
+# Warning Durations
+STAGE_1_BUZZER_DURATION = 2.0  # Seconds
+STAGE_2_RECOVERY_WAIT = 10.0   # Time before restart allowed after shutdown
+
+# GUI Settings
+BG_COLOR = "#0a0a1a"
+PANEL_COLOR = "#1a1a2e"
+ACCENT_GREEN = "#2ecc71"
+ACCENT_RED = "#e74c3c"
+ACCENT_ORANGE = "#f39c12"
+ACCENT_BLUE = "#3498db"
+TEXT_COLOR = "#ffffff"
